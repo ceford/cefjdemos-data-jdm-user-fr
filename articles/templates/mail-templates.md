@@ -97,4 +97,3 @@ Une fois que la substitution est créée, vous pouvez ajuster la mise en page et
 | Utilisateurs : Nouvel utilisateur | Utilisateur - Joomla! | Envoyé à un nouvel utilisateur lorsqu'il est créé dans le backend. |
 
 *Traduit par openai.com*
-
